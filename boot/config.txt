@@ -1,0 +1,32 @@
+# Raspberry Pi 5 Config
+
+# Kernel
+kernel=kernel8.img
+arm_64bit=1
+
+# Display
+hdmi_force_hotplug=1
+hdmi_drive=2
+hdmi_group=2
+hdmi_mode=87
+hdmi_cvt=800 480 60 6 0 0 0
+framebuffer_width=800
+framebuffer_height=480
+
+# GPU Memory
+gpu_mem=256
+
+# UART
+enable_uart=1
+uart_2ndstage=1
+
+# CPU
+arm_boost=1
+over_voltage=6
+arm_freq=2400
+
+# Disable rainbow splash
+disable_splash=1
+
+# Boot delay
+boot_delay=0
